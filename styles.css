@@ -153,6 +153,9 @@ body {
 
 .icon-btn:active { background: var(--surface-2); transform: scale(.95); }
 
+/* Tilbage til forsiden på zydy.dk – et link stylet som de andre topbar-knapper */
+.icon-btn.back { text-decoration: none; color: var(--text-dim); }
+
 svg {
   width: 22px;
   height: 22px;

@@ -1,6 +1,6 @@
 /* Service worker: gør spillet spilbart offline.
    HUSK: tæl CACHE-navnet op ved hver udgivelse, ellers får folk den gamle version. */
-var CACHE = 'ordle-v1';
+var CACHE = 'ordle-v2';
 var ASSETS = [
   './',
   'index.html',
